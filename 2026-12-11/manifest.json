@@ -1,0 +1,50 @@
+{
+  "week": "2026-12-11",
+  "week_title": "أسبوعنا مع الذكاء الاصطناعي",
+  "date": "11 ديسمبر 2026",
+  "caption": "هالأسبوع OpenAI وسّعت Dots لمشتركي Plus، وGoogle أطلقت Gemini 4 Live بترجمة فورية لأكثر من 70 لغة، وAmazon كشفت Ergo أول نموذج مفتوح الأوزان لها، وMiniMax جابت M4 بسياق مليون توكن، وBlack Forest Labs أطلقت FLUX 3.1 لتوليد الصور بثواني. أي خبر شدّكم أكثر؟ قولوا لنا بالتعليقات 👇\n\n#ذكاء_اصطناعي #تعلم_ذاتي #AI #عمان #تقنية",
+  "items": [
+    {
+      "kind": "image",
+      "label": "الغلاف",
+      "url": "https://mohammedfootage-s.github.io/dhati-media/2026-12-11/01_cover.jpg",
+      "preview_url": "https://mohammedfootage-s.github.io/dhati-media/2026-12-11/01_cover.jpg"
+    },
+    {
+      "kind": "video",
+      "label": "OpenAI تطلق Dots لمشتركي Plus",
+      "url": "https://mohammedfootage-s.github.io/dhati-media/2026-12-11/02_story1.mp4",
+      "preview_url": "https://mohammedfootage-s.github.io/dhati-media/2026-12-11/02_story1.jpg"
+    },
+    {
+      "kind": "video",
+      "label": "Google تطلق Gemini 4 Live",
+      "url": "https://mohammedfootage-s.github.io/dhati-media/2026-12-11/03_story2.mp4",
+      "preview_url": "https://mohammedfootage-s.github.io/dhati-media/2026-12-11/03_story2.jpg"
+    },
+    {
+      "kind": "video",
+      "label": "Amazon تطلق Ergo مفتوح الأوزان",
+      "url": "https://mohammedfootage-s.github.io/dhati-media/2026-12-11/04_story3.mp4",
+      "preview_url": "https://mohammedfootage-s.github.io/dhati-media/2026-12-11/04_story3.jpg"
+    },
+    {
+      "kind": "video",
+      "label": "MiniMax تطلق M4 بسياق مليون توكن",
+      "url": "https://mohammedfootage-s.github.io/dhati-media/2026-12-11/05_story4.mp4",
+      "preview_url": "https://mohammedfootage-s.github.io/dhati-media/2026-12-11/05_story4.jpg"
+    },
+    {
+      "kind": "video",
+      "label": "Black Forest Labs تطلق FLUX 3.1",
+      "url": "https://mohammedfootage-s.github.io/dhati-media/2026-12-11/06_story5.mp4",
+      "preview_url": "https://mohammedfootage-s.github.io/dhati-media/2026-12-11/06_story5.jpg"
+    },
+    {
+      "kind": "image",
+      "label": "الختامي",
+      "url": "https://mohammedfootage-s.github.io/dhati-media/2026-12-11/07_closing.jpg",
+      "preview_url": "https://mohammedfootage-s.github.io/dhati-media/2026-12-11/07_closing.jpg"
+    }
+  ]
+}

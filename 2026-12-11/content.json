@@ -1,0 +1,110 @@
+{
+  "date_arabic": "11 ديسمبر 2026",
+  "week_title_omani": "أسبوعنا مع الذكاء الاصطناعي",
+  "top_stories": [
+    {
+      "title": "OpenAI تطلق Dots لمشتركي Plus",
+      "summary": "OpenAI وسّعت Dots، وكلاء شخصيين شغالين طول الوقت، لمشتركي ChatGPT Plus. تشتغل على GPT-6 Astra وتنزل تدريجيًا للبالغين.",
+      "first_word_is_company": false,
+      "company": {
+        "slug": "openai",
+        "name": "OpenAI",
+        "simple_icon": "openai",
+        "youtube_channels": [
+          "@OpenAI"
+        ]
+      },
+      "video_keywords": [
+        "Dots",
+        "ChatGPT Dots",
+        "GPT-6 Astra"
+      ],
+      "official_url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+      "video_seconds": 12
+    },
+    {
+      "title": "Google تطلق Gemini 4 Live",
+      "summary": "Google أطلقت Gemini 4 Live وGemini 4 Live Translate. الرد الصوتي صار بحدود 0.39 ثانية، والترجمة الفورية تدعم أكثر من 70 لغة. متوفرة بتطبيق Gemini وGoogle Translate وGoogle Meet.",
+      "first_word_is_company": false,
+      "company": {
+        "slug": "google",
+        "name": "Google",
+        "simple_icon": "google",
+        "youtube_channels": [
+          "@Google",
+          "@GoogleDeepMind",
+          "@googlegemini"
+        ]
+      },
+      "video_keywords": [
+        "Gemini 4 Live",
+        "Live Translate"
+      ],
+      "official_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "video_seconds": 12
+    },
+    {
+      "title": "Amazon تطلق Ergo مفتوح الأوزان",
+      "summary": "Amazon كشفت عن Ergo، أول نموذج مفتوح الأوزان من تطويرها، بـ1.1 ترليون معامل. متاح بـAmazon Bedrock والأوزان على Hugging Face.",
+      "first_word_is_company": false,
+      "company": {
+        "slug": "amazon",
+        "name": "Amazon",
+        "simple_icon": "amazon",
+        "youtube_channels": [
+          "@amazonwebservices"
+        ]
+      },
+      "video_keywords": [
+        "Amazon Ergo",
+        "Ergo",
+        "re:Invent"
+      ],
+      "official_url": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates",
+      "video_seconds": 12
+    },
+    {
+      "title": "MiniMax تطلق M4 بسياق مليون توكن",
+      "summary": "MiniMax أطلقت M4، نموذج متعدد الوسائط بـ2.74 ترليون معامل وسياق مليون توكن. متاح بالـAPI والخطط المدفوعة، والأوزان المفتوحة وعدوا فيها لاحقًا.",
+      "first_word_is_company": false,
+      "company": {
+        "slug": "minimax",
+        "name": "MiniMax",
+        "youtube_channels": [],
+        "simple_icon": "minimax"
+      },
+      "video_keywords": [
+        "MiniMax M4",
+        "M4"
+      ],
+      "official_url": "https://minimax.io/blog/m4",
+      "video_seconds": 12
+    },
+    {
+      "title": "Black Forest Labs تطلق FLUX 3.1",
+      "summary": "Black Forest Labs أطلقت FLUX 3.1 Image، يولّد صورة بدقة 1MP بحدود 3 ثواني ويدعم التعديل بالقناع. متاح بـImage Studio وBFL API.",
+      "first_word_is_company": false,
+      "company": {
+        "slug": "bfl",
+        "name": "Black Forest Labs",
+        "youtube_channels": [],
+        "domain": "bfl.ai",
+        "logo_url": "https://bfl.ai/apple-icon.png"
+      },
+      "video_keywords": [
+        "FLUX 3.1",
+        "FLUX 3.1 Image"
+      ],
+      "official_url": "https://bfl.ai/blog/flux-3-1",
+      "video_seconds": 12
+    }
+  ],
+  "instagram_caption": "هالأسبوع OpenAI وسّعت Dots لمشتركي Plus، وGoogle أطلقت Gemini 4 Live بترجمة فورية لأكثر من 70 لغة، وAmazon كشفت Ergo أول نموذج مفتوح الأوزان لها، وMiniMax جابت M4 بسياق مليون توكن، وBlack Forest Labs أطلقت FLUX 3.1 لتوليد الصور بثواني. أي خبر شدّكم أكثر؟ قولوا لنا بالتعليقات 👇\n\n#ذكاء_اصطناعي #تعلم_ذاتي #AI #عمان #تقنية",
+  "sources": [
+    "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+    "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates",
+    "https://minimax.io/blog/m4",
+    "https://bfl.ai/blog/flux-3-1"
+  ]
+}
