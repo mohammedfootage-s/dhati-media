@@ -1,0 +1,50 @@
+{
+  "week": "2026-12-25",
+  "week_title": "أسبوعنا مع الذكاء الاصطناعي",
+  "date": "25 ديسمبر 2026",
+  "caption": "هالأسبوع Anthropic أطلقت Claude Opus 5.6 وSonnet 5.6، وGoogle جابت Gemini Helium السريع، وOpenAI فتحت برنامج Voyager مع GPT-Ada، وMeta أطلقت Muse Video 2 بفيديو 30 ثانية، وMistral نزّلت Mistral 5 بأوزان مفتوحة. أي خبر شدّكم أكثر؟ قولوا لنا بالتعليقات 👇\n\n#ذكاء_اصطناعي #تعلم_ذاتي #AI #عمان #تقنية",
+  "items": [
+    {
+      "kind": "image",
+      "label": "الغلاف",
+      "url": "https://mohammedfootage-s.github.io/dhati-media/2026-12-25/01_cover.jpg",
+      "preview_url": "https://mohammedfootage-s.github.io/dhati-media/2026-12-25/01_cover.jpg"
+    },
+    {
+      "kind": "video",
+      "label": "Anthropic تطلق Claude Opus 5.6",
+      "url": "https://mohammedfootage-s.github.io/dhati-media/2026-12-25/02_story1.mp4",
+      "preview_url": "https://mohammedfootage-s.github.io/dhati-media/2026-12-25/02_story1.jpg"
+    },
+    {
+      "kind": "video",
+      "label": "Google تطلق Gemini Helium",
+      "url": "https://mohammedfootage-s.github.io/dhati-media/2026-12-25/03_story2.mp4",
+      "preview_url": "https://mohammedfootage-s.github.io/dhati-media/2026-12-25/03_story2.jpg"
+    },
+    {
+      "kind": "video",
+      "label": "OpenAI تطلق برنامج Voyager",
+      "url": "https://mohammedfootage-s.github.io/dhati-media/2026-12-25/04_story3.mp4",
+      "preview_url": "https://mohammedfootage-s.github.io/dhati-media/2026-12-25/04_story3.jpg"
+    },
+    {
+      "kind": "video",
+      "label": "Meta تطلق Muse Video 2",
+      "url": "https://mohammedfootage-s.github.io/dhati-media/2026-12-25/05_story4.mp4",
+      "preview_url": "https://mohammedfootage-s.github.io/dhati-media/2026-12-25/05_story4.jpg"
+    },
+    {
+      "kind": "video",
+      "label": "Mistral تطلق نماذج 5 مفتوحة",
+      "url": "https://mohammedfootage-s.github.io/dhati-media/2026-12-25/06_story5.mp4",
+      "preview_url": "https://mohammedfootage-s.github.io/dhati-media/2026-12-25/06_story5.jpg"
+    },
+    {
+      "kind": "image",
+      "label": "الختامي",
+      "url": "https://mohammedfootage-s.github.io/dhati-media/2026-12-25/07_closing.jpg",
+      "preview_url": "https://mohammedfootage-s.github.io/dhati-media/2026-12-25/07_closing.jpg"
+    }
+  ]
+}

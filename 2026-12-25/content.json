@@ -1,0 +1,112 @@
+{
+  "date_arabic": "25 ديسمبر 2026",
+  "week_title_omani": "أسبوعنا مع الذكاء الاصطناعي",
+  "top_stories": [
+    {
+      "title": "Anthropic تطلق Claude Opus 5.6",
+      "summary": "Anthropic أطلقت Claude Opus 5.6 وClaude Sonnet 5.6 للبرمجة والتحليل والتصميم. الأسعار نفسها بدون زيادة، وSonnet 5.6 صار الافتراضي بالخطة المجانية.",
+      "first_word_is_company": false,
+      "company": {
+        "slug": "anthropic",
+        "name": "Anthropic",
+        "simple_icon": "anthropic",
+        "youtube_channels": [
+          "@claude",
+          "@anthropic-ai"
+        ]
+      },
+      "video_keywords": [
+        "Claude Opus 5.6",
+        "Sonnet 5.6"
+      ],
+      "official_url": "https://www.anthropic.com/news/claude-opus-5-6",
+      "video_seconds": 12
+    },
+    {
+      "title": "Google تطلق Gemini Helium",
+      "summary": "Google أطلقت Gemini Helium، نموذج سريع وأرخص يطابق ذكاء Hydrogen بمخرجات أقل 40%. متوفر بـGemini API وتطبيق Gemini وAI Studio.",
+      "first_word_is_company": false,
+      "company": {
+        "slug": "google",
+        "name": "Google",
+        "simple_icon": "google",
+        "youtube_channels": [
+          "@Google",
+          "@GoogleDeepMind",
+          "@googlegemini"
+        ]
+      },
+      "video_keywords": [
+        "Gemini Helium",
+        "Helium"
+      ],
+      "official_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "video_seconds": 12
+    },
+    {
+      "title": "OpenAI تطلق برنامج Voyager",
+      "summary": "OpenAI أطلقت Voyager، برنامج وصول مبكر لشركات مختارة، وأول نموذج فيه GPT-Ada. يتوفر عبر Codex وAPI، وما راح ينزل لـChatGPT حاليًا.",
+      "first_word_is_company": false,
+      "company": {
+        "slug": "openai",
+        "name": "OpenAI",
+        "simple_icon": "openai",
+        "youtube_channels": [
+          "@OpenAI"
+        ]
+      },
+      "video_keywords": [
+        "Voyager",
+        "GPT-Ada"
+      ],
+      "official_url": "https://openai.com/index/voyager/",
+      "video_seconds": 12
+    },
+    {
+      "title": "Meta تطلق Muse Video 2",
+      "summary": "Meta أطلقت Muse Video 2 وMuse Image 2. الفيديو يوصل 30 ثانية بصوت متزامن، ويبني مشاهد متعددة من طلب واحد، وجاي لـInstagram وWhatsApp.",
+      "first_word_is_company": false,
+      "company": {
+        "slug": "meta",
+        "name": "Meta",
+        "simple_icon": "meta",
+        "youtube_channels": [
+          "@AIatMeta"
+        ]
+      },
+      "video_keywords": [
+        "Muse Video 2",
+        "Muse Image 2"
+      ],
+      "official_url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+      "video_seconds": 12
+    },
+    {
+      "title": "Mistral تطلق نماذج 5 مفتوحة",
+      "summary": "Mistral أطلقت معاينة Mistral 5 Nano وMistral 5 Flash بأوزان مفتوحة بالشراكة مع NVIDIA. سياق مليون توكن، ومتاحين بالـAPI.",
+      "first_word_is_company": false,
+      "company": {
+        "slug": "mistral",
+        "name": "Mistral",
+        "simple_icon": "mistralai",
+        "youtube_channels": [
+          "@MistralAI"
+        ]
+      },
+      "video_keywords": [
+        "Mistral 5",
+        "Mistral 5 Flash"
+      ],
+      "official_url": "https://docs.mistral.ai/resources/release-notes/2026-12-17-mistral-5-nano-and-flash-public-preview",
+      "video_seconds": 12
+    }
+  ],
+  "instagram_caption": "هالأسبوع Anthropic أطلقت Claude Opus 5.6 وSonnet 5.6، وGoogle جابت Gemini Helium السريع، وOpenAI فتحت برنامج Voyager مع GPT-Ada، وMeta أطلقت Muse Video 2 بفيديو 30 ثانية، وMistral نزّلت Mistral 5 بأوزان مفتوحة. أي خبر شدّكم أكثر؟ قولوا لنا بالتعليقات 👇\n\n#ذكاء_اصطناعي #تعلم_ذاتي #AI #عمان #تقنية",
+  "sources": [
+    "https://www.anthropic.com/news/claude-opus-5-6",
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "https://openai.com/index/voyager/",
+    "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+    "https://docs.mistral.ai/resources/release-notes/2026-12-17-mistral-5-nano-and-flash-public-preview"
+  ]
+}
