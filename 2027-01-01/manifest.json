@@ -1,0 +1,50 @@
+{
+  "week": "2027-01-01",
+  "week_title": "أسبوعنا مع الذكاء الاصطناعي",
+  "date": "1 يناير 2027",
+  "caption": "هالأسبوع OpenAI جابت معاينة تطبيقات iPhone داخل Codex Cloud، وTencent فتحت أوزان Hy4.1 Flash، وMoonshot AI أطلقت Kimi K3.2 Flash بسياق مليون توكن، وKakao بدأت تجربة وكيل Hearts، وMoore Threads كشفت رقاقة MTT S6000. أي خبر شدّكم أكثر؟ قولوا لنا بالتعليقات 👇\n\n#ذكاء_اصطناعي #تعلم_ذاتي #AI #عمان #تقنية",
+  "items": [
+    {
+      "kind": "image",
+      "label": "الغلاف",
+      "url": "https://mohammedfootage-s.github.io/dhati-media/2027-01-01/01_cover.jpg",
+      "preview_url": "https://mohammedfootage-s.github.io/dhati-media/2027-01-01/01_cover.jpg"
+    },
+    {
+      "kind": "video",
+      "label": "OpenAI تضيف معاينة تطبيقات iPhone",
+      "url": "https://mohammedfootage-s.github.io/dhati-media/2027-01-01/02_story1.mp4",
+      "preview_url": "https://mohammedfootage-s.github.io/dhati-media/2027-01-01/02_story1.jpg"
+    },
+    {
+      "kind": "video",
+      "label": "Tencent تفتح أوزان Hy4.1 Flash",
+      "url": "https://mohammedfootage-s.github.io/dhati-media/2027-01-01/03_story2.mp4",
+      "preview_url": "https://mohammedfootage-s.github.io/dhati-media/2027-01-01/03_story2.jpg"
+    },
+    {
+      "kind": "video",
+      "label": "Moonshot AI تطلق Kimi K3.2 Flash",
+      "url": "https://mohammedfootage-s.github.io/dhati-media/2027-01-01/04_story3.mp4",
+      "preview_url": "https://mohammedfootage-s.github.io/dhati-media/2027-01-01/04_story3.jpg"
+    },
+    {
+      "kind": "video",
+      "label": "Kakao تبدأ تجربة وكيل Hearts",
+      "url": "https://mohammedfootage-s.github.io/dhati-media/2027-01-01/05_story4.mp4",
+      "preview_url": "https://mohammedfootage-s.github.io/dhati-media/2027-01-01/05_story4.jpg"
+    },
+    {
+      "kind": "video",
+      "label": "Moore Threads تكشف رقاقة MTT S6000",
+      "url": "https://mohammedfootage-s.github.io/dhati-media/2027-01-01/06_story5.mp4",
+      "preview_url": "https://mohammedfootage-s.github.io/dhati-media/2027-01-01/06_story5.jpg"
+    },
+    {
+      "kind": "image",
+      "label": "الختامي",
+      "url": "https://mohammedfootage-s.github.io/dhati-media/2027-01-01/07_closing.jpg",
+      "preview_url": "https://mohammedfootage-s.github.io/dhati-media/2027-01-01/07_closing.jpg"
+    }
+  ]
+}

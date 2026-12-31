@@ -1,0 +1,102 @@
+{
+  "date_arabic": "1 يناير 2027",
+  "week_title_omani": "أسبوعنا مع الذكاء الاصطناعي",
+  "top_stories": [
+    {
+      "title": "OpenAI تضيف معاينة تطبيقات iPhone",
+      "summary": "OpenAI أضافت لـCodex Cloud معاينة حية لتطبيقات iPhone وiPad داخل المتصفح. تصف التطبيق من ChatGPT وتجربه وتعدّل عليه بدون Mac، ومتاحة لمشتركي Plus وPro وBusiness.",
+      "first_word_is_company": false,
+      "company": {
+        "slug": "openai",
+        "name": "OpenAI",
+        "simple_icon": "openai",
+        "youtube_channels": [
+          "@OpenAI"
+        ]
+      },
+      "video_keywords": [
+        "Codex Cloud",
+        "Codex"
+      ],
+      "official_url": "https://help.openai.com/en/articles/20001545-using-codex-cloud",
+      "video_seconds": 12
+    },
+    {
+      "title": "Tencent تفتح أوزان Hy4.1 Flash",
+      "summary": "Tencent نزّلت أوزان Hy4.1 Flash مفتوحة، نموذج بسياق مليون توكن. حقق 74.9% بمقياس OSWorld، وهو أرخص نماذج Hy عندها.",
+      "first_word_is_company": false,
+      "company": {
+        "slug": "tencent",
+        "name": "Tencent",
+        "domain": "tencent.com",
+        "youtube_channels": []
+      },
+      "video_keywords": [
+        "Hy4.1 Flash",
+        "Tencent Hy"
+      ],
+      "official_url": "https://huggingface.co/tencent/Hy4.1-flash",
+      "video_seconds": 12
+    },
+    {
+      "title": "Moonshot AI تطلق Kimi K3.2 Flash",
+      "summary": "Moonshot AI أطلقت Kimi K3.2 Flash، أول نموذج Flash عندها بسياق مليون توكن ويدعم الصور والفيديو. مصمم للشغل الكثيف بتكلفة أقل.",
+      "first_word_is_company": false,
+      "company": {
+        "slug": "moonshot",
+        "name": "Moonshot AI",
+        
+        "youtube_channels": []
+      },
+      "video_keywords": [
+        "Kimi K3.2 Flash",
+        "Kimi"
+      ],
+      "official_url": "https://www.kimi.com",
+      "video_seconds": 12
+    },
+    {
+      "title": "Kakao تبدأ تجربة وكيل Hearts",
+      "summary": "Kakao بدأت التجربة المغلقة لـHearts، وكيل ذكاء اصطناعي داخل KakaoTalk يرسل الرسائل ويدير المواعيد والتحويلات بطلب منك. الإطلاق الرسمي بالنصف الأول من 2027.",
+      "first_word_is_company": false,
+      "company": {
+        "slug": "kakao",
+        "name": "Kakao",
+        "simple_icon": "kakaotalk",
+        "domain": "kakaocorp.com",
+        "youtube_channels": []
+      },
+      "video_keywords": [
+        "Kakao Hearts",
+        "Hearts"
+      ],
+      "official_url": "https://www.kakaocorp.com",
+      "video_seconds": 12
+    },
+    {
+      "title": "Moore Threads تكشف رقاقة MTT S6000",
+      "summary": "Moore Threads كشفت رقاقة الذكاء الاصطناعي MTT S6000 بقوة حوسبة ثلاثة أضعاف الجيل السابق. تتباع ضمن نظام C256 اللي يربط 256 رقاقة، وJD.com تختبرها حاليًا.",
+      "first_word_is_company": false,
+      "company": {
+        "slug": "moore-threads",
+        "name": "Moore Threads",
+        "domain": "mthreads.com",
+        "youtube_channels": []
+      },
+      "video_keywords": [
+        "MTT S6000",
+        "Moore Threads"
+      ],
+      "official_url": "https://thenextweb.com/news/moore-threads-ai-chip-s6000-us-china-computing-gap",
+      "video_seconds": 12
+    }
+  ],
+  "instagram_caption": "هالأسبوع OpenAI جابت معاينة تطبيقات iPhone داخل Codex Cloud، وTencent فتحت أوزان Hy4.1 Flash، وMoonshot AI أطلقت Kimi K3.2 Flash بسياق مليون توكن، وKakao بدأت تجربة وكيل Hearts، وMoore Threads كشفت رقاقة MTT S6000. أي خبر شدّكم أكثر؟ قولوا لنا بالتعليقات 👇\n\n#ذكاء_اصطناعي #تعلم_ذاتي #AI #عمان #تقنية",
+  "sources": [
+    "https://help.openai.com/en/articles/20001545-using-codex-cloud",
+    "https://huggingface.co/tencent/Hy4.1-flash",
+    "https://www.kimi.com",
+    "https://www.kakaocorp.com",
+    "https://thenextweb.com/news/moore-threads-ai-chip-s6000-us-china-computing-gap"
+  ]
+}
